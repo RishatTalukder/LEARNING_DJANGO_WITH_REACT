@@ -1,0 +1,3 @@
+[submodule "PART_1_TODO_LIST"]
+	path = PART_1_TODO_LIST
+	url = https://github.com/RishatTalukder/Django_ToDo
